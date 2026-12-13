@@ -1,5 +1,7 @@
 # Casebook 221B: The Marlowe Star
 
+**Live:** [devadd2105-max.github.io/221b-casebook/](https://devadd2105-max.github.io/221b-casebook/)
+
 A browser detective game played entirely as Sherlock Holmes, starting in the sitting room at 221B Baker Street, Sunday 12 October 1890.
 
 Sir Alistair Marlowe's diamond has vanished from a locked safe. You have a telegram and five days. There is no menu of choices: type anything you would say or do.
